@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "recipe_disabler",
+  "version": "${version}",
+  "name": "Recipe Editor",
+  "description": "Take full control of crafting. Disable any recipe by id, output item or recipe type with regex templates, protect recipes you want to keep, and add your own custom recipes. Manage everything in game with a pixel art editor (default key J) or with the /recipes command, undo mistakes, import and export setups, and keep separate rules per world. Works on dedicated servers and in singleplayer.",
+  "license": "MIT",
+  "icon": "assets/recipe_disabler/icon.png",
+  "authors": [
+    "Nerjal_Nosk"
+  ],
+  "contributors": [
+    "antan"
+  ],
+  "contact": {
+    "sources": "https://github.com/NerjalNosk/RecipeDisabler",
+    "issues": "https://github.com/NerjalNosk/RecipeDisabler/issues"
+  },
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "antan.recipe_disabler.fabric.RecipeDisablerFabric"
+    ],
+    "client": [
+      "antan.recipe_disabler.fabric.client.RecipeDisablerFabricClient"
+    ]
+  },
+  "mixins": [
+    "recipe_disabler.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1",
+    "java": ">=21"
+  },
+  "recommends": {
+    "roughlyenoughitems": "*"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "mappings": {
+    "antan/recipe_disabler/mixin/MinecraftServerMixin": {
+      "reloadResources": "Lnet/minecraft/server/MinecraftServer;method_29439(Ljava/util/Collection;)Ljava/util/concurrent/CompletableFuture;"
+    },
+    "antan/recipe_disabler/mixin/MultiPackResourceManagerMixin": {
+      "listResources": "Lnet/minecraft/class_6861;method_14488(Ljava/lang/String;Ljava/util/function/Predicate;)Ljava/util/Map;"
+    },
+    "antan/recipe_disabler/mixin/RecipeManagerMixin": {
+      "apply(Ljava/util/Map;Lnet/minecraft/server/packs/resources/ResourceManager;Lnet/minecraft/util/profiling/ProfilerFiller;)V": "Lnet/minecraft/class_1863;method_20705(Ljava/util/Map;Lnet/minecraft/class_3300;Lnet/minecraft/class_3695;)V"
+    }
+  },
+  "data": {
+    "named:intermediary": {
+      "antan/recipe_disabler/mixin/MinecraftServerMixin": {
+        "reloadResources": "Lnet/minecraft/server/MinecraftServer;method_29439(Ljava/util/Collection;)Ljava/util/concurrent/CompletableFuture;"
+      },
+      "antan/recipe_disabler/mixin/MultiPackResourceManagerMixin": {
+        "listResources": "Lnet/minecraft/class_6861;method_14488(Ljava/lang/String;Ljava/util/function/Predicate;)Ljava/util/Map;"
+      },
+      "antan/recipe_disabler/mixin/RecipeManagerMixin": {
+        "apply(Ljava/util/Map;Lnet/minecraft/server/packs/resources/ResourceManager;Lnet/minecraft/util/profiling/ProfilerFiller;)V": "Lnet/minecraft/class_1863;method_20705(Ljava/util/Map;Lnet/minecraft/class_3300;Lnet/minecraft/class_3695;)V"
+      }
+    }
+  }
+}

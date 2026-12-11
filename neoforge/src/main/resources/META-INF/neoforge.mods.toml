@@ -1,0 +1,29 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+issueTrackerURL = "https://github.com/NerjalNosk/RecipeDisabler/issues"
+
+[[mixins]]
+config = "recipe_disabler.mixins.json"
+
+[[mods]]
+modId = "recipe_disabler"
+version = "${version}"
+displayName = "Recipe Editor"
+authors = "Nerjal_Nosk, antan"
+description = '''Take full control of crafting. Disable any recipe by id, output item or recipe type with regex templates, protect recipes you want to keep, and add your own custom recipes. Manage everything in game with a pixel art editor (default key J) or with the /recipes command, undo mistakes, import and export setups, and keep separate rules per world. Works on dedicated servers and in singleplayer.'''
+logoFile = "assets/recipe_disabler/icon.png"
+
+[[dependencies.recipe_disabler]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.recipe_disabler]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
